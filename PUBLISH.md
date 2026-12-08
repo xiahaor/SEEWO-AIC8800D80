@@ -1,8 +1,8 @@
 # 发布到 GitHub 的准备清单
 
 > **当前状态（2026-12-08）**：仓库已创建并完成首次推送 —— `main` 含 v2 提交，
-> tag `v2` 已推送，CI 校验通过。剩余：创建 Release 并上传 `dist/` 附件、补充仓库 topics。
-> 以下步骤保留作为记录 / 后续版本参考。
+> tag `v2` 已推送，CI 校验通过；**Release v2 已发布（两个附件已上传）**。
+> 剩余：补充仓库 topics。以下步骤保留作为记录 / 后续版本参考。
 
 ## 0. 需要你决定 / 补充
 
@@ -45,12 +45,14 @@ git branch -M main
 git push -u origin main
 ```
 
-## 4. 发布 Release（附件是 `dist/` 下的两个 zip）
+## 4. 发布 Release（已完成：v2，附件已上传）
 
 `dist/` 已被 `.gitignore` 忽略，里面的文件只用于上传：
 
-- `dist/希沃MT61A-SHH_无线驱动_v2_2026-12-08.zip` —— 主包（约 1.1 MB，由 `tools/pack.py` 确定性构建）
-- `dist/可选_原厂包_AIC8800D80_20241114.zip` —— 原厂完整包（约 6.6 MB，可选下载）
+- `dist/SEEWO-MT61A-SHH_AIC8800_driver_v2_2026-12-08.zip` —— 主包（约 1.1 MB，由 `tools/pack.py` 确定性构建）
+- `dist/AIC8800D80_original-package_20241114.zip` —— 原厂完整包（约 6.6 MB，可选下载）
+
+> ⚠️ **GitHub 会改写非 ASCII 附件名**（实测 `测试.zip` → `default.zip`），所以 Release 附件必须用 ASCII 文件名；`tools/pack.py` 已按 ASCII 输出。
 
 **方式 A：网页**
 
@@ -63,7 +65,7 @@ git push -u origin main
 **方式 B：gh CLI**
 
 ```bash
-gh release create v2 dist/希沃MT61A-SHH_无线驱动_v2_2026-12-08.zip dist/可选_原厂包_AIC8800D80_20241114.zip \
+gh release create v2 dist/SEEWO-MT61A-SHH_AIC8800_driver_v2_2026-12-08.zip dist/AIC8800D80_original-package_20241114.zip \
   --title "v2 — 希沃 MT61A-SHH 无线驱动（AIC8800）" \
   --notes-file dist/RELEASE_NOTES-v2.md
 ```

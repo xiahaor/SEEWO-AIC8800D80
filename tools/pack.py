@@ -14,6 +14,8 @@ import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PKG_NAME = "希沃MT61A-SHH_无线驱动_v2_2026-12-08"
+ASSET_NAME = "SEEWO-MT61A-SHH_AIC8800_driver_v2_2026-12-08.zip"
+OPTIONAL_ASSET = "AIC8800D80_original-package_20241114.zip"
 MANIFEST = os.path.join(ROOT, "SHA256SUMS.txt")
 DIST = os.path.join(ROOT, "dist")
 
@@ -95,7 +97,7 @@ def verify(files):
 
 def build(files):
     os.makedirs(DIST, exist_ok=True)
-    out = os.path.join(DIST, PKG_NAME + ".zip")
+    out = os.path.join(DIST, ASSET_NAME)
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         for rel in files:
             full = os.path.join(ROOT, rel.replace("\\", os.sep))
@@ -124,7 +126,7 @@ def main(argv):
     out = build(files)
     print("sha256:", sha256(out))
     if original:
-        dst = os.path.join(DIST, os.path.basename(original))
+        dst = os.path.join(DIST, OPTIONAL_ASSET)
         shutil.copyfile(original, dst)
         print("copied original:", dst)
     return 0

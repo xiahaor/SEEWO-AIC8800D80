@@ -51,10 +51,15 @@ CI（`.github/workflows/verify.yml`）会在每次 push / PR 时执行同样的�
 
 完整清单见根目录 `SHA256SUMS.txt`。
 
-## 5. 原厂完整包（Release 附件）
+## 5. Release 附件
 
-`可选_原厂包_AIC8800D80_20241114.zip`：
+| 附件 | SHA-256 |
+|---|---|
+| `SEEWO-MT61A-SHH_AIC8800_driver_v2_2026-12-08.zip`（主包） | `07dd4cb10a7ec3e057129d5ffeeb397cb7cf2f8d336bf6f84e9ada9c663c6ebe` |
+| `AIC8800D80_original-package_20241114.zip`（原厂包） | `b050281300467702a5c75075597ad21f85537434c7316fc2ea942133eb659ecf` |
 
-`b050281300467702a5c75075597ad21f85537434c7316fc2ea942133eb659ecf`
+> GitHub 会改写非 ASCII 附件名（中文名会被替换），所以 Release 附件统一用 ASCII 文件名；包内文件/文件夹名不变。
 
-该文件为原厂包的逐字节副本（内含 Windows 7~11 Setup.exe 与 Linux 驱动 / 固件 / 教程），仅供备用。
+### 说明
+
+原厂包为逐字节副本（内含 Windows 7~11 `Setup.exe` 与 Linux 驱动 / 固件 / 教程），仅供备用。
