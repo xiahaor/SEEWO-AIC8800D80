@@ -1,16 +1,17 @@
 # 发布到 GitHub 的准备清单
 
-本目录已经是一个可直接提交的仓库（已 `git init` 并 `git add`，**尚未提交**）。
-以下步骤需要你确认 / 执行。
+> **当前状态（2026-12-08）**：仓库已创建并完成首次推送 —— `main` 含 v2 提交，
+> tag `v2` 已推送，CI 校验通过。剩余：创建 Release 并上传 `dist/` 附件、补充仓库 topics。
+> 以下步骤保留作为记录 / 后续版本参考。
 
 ## 0. 需要你决定 / 补充
 
-- [ ] **仓库名**：当前建议 `aic8800d80-win-driver`（目录名即仓库名，可改）
-- [ ] **公开 / 私有**：公开前请阅读 [NOTICE.md](NOTICE.md)（第三方驱动二进制）与 [LICENSE](LICENSE)
-- [ ] **LICENSE 版权人**：当前为 `aic8800d80-win-driver contributors`，可改成你的名字 / GitHub 用户名
-- [ ] **git 提交身份**：`user.name` / `user.email`（首次提交需要）
+- [x] **仓库名**：`SEEWO-AIC8800D80`（已完成）
+- [x] **公开 / 私有**：已建为公开仓库；分发声明见 [NOTICE.md](NOTICE.md)
+- [x] **LICENSE 版权人**：`aic8800d80-win-driver contributors`（MIT，仅脚本+文档）
+- [x] **git 提交身份**：`xiahaor <122138998+xiahaor@users.noreply.github.com>`
 
-## 1. 首次提交
+## 1. 首次提交（已完成：commit `b26bf7f`）
 
 ```bash
 cd aic8800d80-win-driver
@@ -36,7 +37,7 @@ gh repo create aic8800d80-win-driver --public --source=. --remote=origin --push
 
 > 若用方式 B，第 3 步的推送可跳过。
 
-## 3. 推送
+## 3. 推送（已完成：`main` 与 tag `v2`）
 
 ```bash
 git remote add origin https://github.com/<你的用户名>/<仓库名>.git
