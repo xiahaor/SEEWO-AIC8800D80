@@ -1,0 +1,12 @@
+# 运行时生成
+/安装日志.txt
+/安装结果.txt
+*.log
+
+# 发布产物（上传到 GitHub Releases，不入库）
+/dist/
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
