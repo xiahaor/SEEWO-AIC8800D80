@@ -20,8 +20,15 @@ AIC、AIC8800、希沃 / seewo、Windows、Microsoft 等均为各自权利人的
 
 ## 脚本与文档
 
-本仓库的脚本、文档与整理工作采用 **MIT 许可**（见 [LICENSE](LICENSE)）。
-**MIT 许可不适用于 `驱动/` 下的二进制文件**，这些文件的权利仍归其原始权利人。
+本仓库的脚本、文档、打包工具与整理工作采用 **MIT 许可**（见 [LICENSE](LICENSE)）。
+**MIT 许可不适用于 `驱动/` 下的二进制文件**，这些文件的权利仍归其原始权利人；
+`驱动/` 目录内另见 [驱动/README.md](驱动/README.md)。
+
+## Release 附件
+
+Release 中的 `AIC8800D80_original-package_20241114.zip`（原厂完整包）同样**不是 MIT 许可**：
+其中的 Windows `Setup.exe`、Linux 驱动源码/固件等版权归 AIC Semiconductor，可能另受其原始许可约束。
+本仓库仅将其作为原厂备份随 Release 提供，不做任何修改或再许可。
 
 ## 使用风险
 

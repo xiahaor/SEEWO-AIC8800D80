@@ -28,6 +28,8 @@ PACKAGE_FILES = [
     "SHA256SUMS.txt",
 ]
 PACKAGE_DIRS = ["驱动"]
+# 驱动/ 下的说明文件只在仓库中展示，不进入发布包
+SKIP_DRIVER_FILES = {"README.md", "NOTICE.md", "LICENSE"}
 
 
 def sha256(path):
@@ -49,6 +51,8 @@ def collect():
         base = os.path.join(ROOT, d)
         for dirpath, _dirnames, filenames in os.walk(base):
             for fn in filenames:
+                if fn in SKIP_DRIVER_FILES:
+                    continue
                 full = os.path.join(dirpath, fn)
                 files.append(os.path.relpath(full, ROOT).replace(os.sep, "\\"))
     return files

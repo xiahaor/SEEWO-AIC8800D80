@@ -118,6 +118,8 @@ Windows 会按 `DriverVer` 优先选新版（16.2.32.430）；旧版默认不装
 - 本项目为**非官方**整理，与 AIC Semiconductor、视源股份/希沃（CVTE/seewo）、Microsoft 均无隶属或授权关系；
 - `驱动/` 内的二进制版权归 **AIC Semiconductor (Shanghai) Co., Ltd.**，WHQL 目录签名由 Microsoft 签发；本仓库未修改这些文件，仅为设备维护目的收集分发，如权利人认为不妥请联系移除；
 - 本仓库的脚本与文档采用 **MIT** 许可（见 [LICENSE](LICENSE)），**不覆盖** `驱动/` 下的二进制文件；
+  也不覆盖 Release 中的原厂完整包。GitHub 显示的 “MIT” 标签仅代表仓库的代码/文档部分；
+
 - 商标归各自权利人；使用风险自负。
 
 详细条款见 [NOTICE.md](NOTICE.md)。
